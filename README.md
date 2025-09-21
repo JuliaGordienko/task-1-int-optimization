@@ -1,4 +1,4 @@
-## Проект task-2-bignum-arithmetic
+## Проект task-1-int-optimization
 
 Требуется Python 3.12 или выше.
 
